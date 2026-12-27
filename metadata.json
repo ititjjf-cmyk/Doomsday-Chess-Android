@@ -1,0 +1,6 @@
+{
+  "name": "Doomsday Chess",
+  "description": "A top-down tactical chess game pitting the white Avengers, X-Men, Thunderbolts, and Fantastic Four alliance against Doctor Doom's green controlled forces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
